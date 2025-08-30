@@ -8,3 +8,6 @@ Ajay loves Pyspark.
 
 
 Ajay learns DataBricks.
+
+
+Ajay is yet to learn Apache Airflow and Apache Kafka.
